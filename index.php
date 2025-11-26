@@ -1,0 +1,26 @@
+<?php
+$docRoot = $_SERVER['DOCUMENT_ROOT'];
+$app_path = '/FieldExperiment/App';
+require_once $docRoot . $app_path . '/.core/DataBase.php';
+require_once $docRoot . $app_path . '/.core/session.php';
+require_once $docRoot . $app_path . '/.core/Logic.php';
+require_once $docRoot . $app_path . '/.core/ExperimentActions.php';
+require_once $docRoot . $app_path . '/.core/ExperimentsTable.php';
+require_once $docRoot . $app_path . '/.core/DepartmentActions.php';
+require_once $docRoot . $app_path . '/.core/DepartmentsTable.php';
+require_once $docRoot . $app_path . '/.core/PositionActions.php';
+require_once $docRoot . $app_path . '/.core/PositionsTable.php';
+require_once $docRoot . $app_path . '/.core/ResearcherActions.php';
+require_once $docRoot . $app_path . '/.core/ResearchersTable.php';
+require_once $docRoot . $app_path . '/.core/RoleActions.php';
+require_once $docRoot . $app_path . '/.core/RolesTable.php';
+require_once $docRoot . $app_path . '/.core/PlotsTable.php';
+require_once $docRoot . $app_path . '/.core/FactorsTable.php';
+require_once $docRoot . $app_path . '/.core/VariantsTable.php';
+require_once $docRoot . $app_path . '/.core/ReplicationsTable.php';
+require_once $docRoot . $app_path . '/.core/ParametersTable.php';
+require_once $docRoot . $app_path . '/.core/ParameterActions.php';
+require_once $docRoot . $app_path . '/.core/ParameterСategoriesActions.php';
+require_once $docRoot . $app_path . '/.core/ParameterCategoriesTable.php';
+require_once $docRoot . $app_path . '/.core/MeasurementActions.php';
+require_once $docRoot . $app_path . '/.core/MeasurementsTable.php';
